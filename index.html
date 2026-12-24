@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#10100f">
+<meta name="description" content="La Sobremesa. Cocina para compartir, platos al centro y tiempo para quedarse. Proyecto conceptual.">
+<title>La Sobremesa — Una mesa, todo el tiempo</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#10100f;--fg:#f1eee8;--muted:#a9a49a;--line:rgba(241,238,232,.2);--accent:#c77a55;--sans:'DM Sans',Arial,sans-serif;--display:'Manrope',Arial,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--sans);-webkit-font-smoothing:antialiased}a{color:inherit;text-decoration:none}img{display:block;width:100%;height:100%;object-fit:cover}button,a{-webkit-tap-highlight-color:transparent}.wrap{width:min(1320px,calc(100% - 72px));margin:auto}
+header{height:82px;position:absolute;z-index:5;inset:0 0 auto;display:flex;align-items:center;justify-content:space-between;padding:0 max(36px,calc((100vw - 1320px)/2));border-bottom:1px solid rgba(255,255,255,.13)}
+.brand{font:800 17px var(--display);letter-spacing:-.8px;text-transform:uppercase}.brand span{color:var(--accent)}.nav{display:flex;gap:34px}.nav a,.header-note{font-size:10px;letter-spacing:1.6px;text-transform:uppercase;color:#d0cbc2}.nav a{transition:color .25s}.nav a:hover{color:var(--accent)}.header-note{border:1px solid rgba(255,255,255,.35);padding:12px 15px}
+.hero{min-height:820px;height:100svh;max-height:1050px;position:relative;display:grid;place-items:center;overflow:hidden;background:#0c0c0b}
+.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.4),rgba(0,0,0,.08) 45%,rgba(0,0,0,.72)),linear-gradient(90deg,rgba(0,0,0,.3),transparent 65%);z-index:1}
+.hero-image{position:absolute;inset:0;opacity:.76}.hero-image img{object-position:center 55%;filter:brightness(.72) saturate(.72);animation:slowfloat 8s ease-in-out infinite alternate}
+.hero-inner{position:relative;z-index:2;width:min(1320px,calc(100% - 72px));margin:90px auto 0;text-align:center}
+.eyebrow{font-size:10px;letter-spacing:3px;text-transform:uppercase;color:#d9a084;font-weight:600}
+.hero h1{font:800 clamp(82px,15.2vw,220px)/.79 var(--display);letter-spacing:-.105em;text-transform:uppercase;margin:36px 0 25px;white-space:nowrap;text-shadow:0 12px 50px rgba(0,0,0,.18)}
+.hero h1 span{display:block}.hero h1 .second{color:#d8d1c6}
+.hero-sub{font-size:14px;line-height:1.7;color:#e3ddd3;max-width:330px;margin:32px auto 0}
+.hero-meta{position:absolute;z-index:2;left:36px;bottom:36px;font:10px var(--sans);letter-spacing:1.8px;text-transform:uppercase;color:#d5cec3}
+.hero-index{position:absolute;z-index:2;right:36px;bottom:36px;font:10px var(--sans);letter-spacing:1.8px;color:#d5cec3}
+.intro{padding:150px 0 145px}.intro-grid{display:grid;grid-template-columns:1fr 1fr;gap:12%;align-items:start}.micro{font-size:10px;letter-spacing:2px;text-transform:uppercase;color:var(--accent)}h2{font:600 clamp(48px,7vw,92px)/.98 var(--display);letter-spacing:-.075em;margin:24px 0 0}.intro-copy{padding-top:48px;max-width:490px}.intro-copy p{font-size:16px;line-height:1.9;color:#bdb7ad;margin:0 0 22px}.intro-copy strong{color:var(--fg);font-weight:500}
+.gallery{padding:0 0 150px}.gallery-head{display:flex;justify-content:space-between;align-items:end;margin-bottom:42px}.gallery-head p{max-width:250px;font-size:12px;line-height:1.7;color:var(--muted)}.gallery-grid{display:grid;grid-template-columns:1.12fr .88fr;gap:10px}.gallery-main{height:680px;position:relative}.gallery-stack{display:grid;grid-template-rows:1fr 1fr;gap:10px}.gallery-small{height:335px;position:relative}.gallery-grid img{filter:saturate(.78);transition:transform .8s cubic-bezier(.2,.7,.2,1),filter .8s}.gallery-grid a{overflow:hidden}.gallery-grid a:hover img{transform:scale(1.035);filter:saturate(1)}.img-caption{position:absolute;left:24px;bottom:22px;font:500 22px var(--display);letter-spacing:-.04em;text-shadow:0 2px 18px #000}.img-caption small{display:block;font:10px var(--sans);letter-spacing:2px;text-transform:uppercase;color:#e2a181;margin-bottom:8px}
+.statement{padding:145px 0;background:#d7cfc2;color:#151412}.statement-grid{display:grid;grid-template-columns:1fr 1fr;gap:10%;align-items:center}.statement h2{max-width:650px}.statement p{font-size:16px;line-height:1.9;color:#514b43;max-width:420px}.statement .micro{color:#8e5035}
+.space{padding:150px 0}.space-grid{display:grid;grid-template-columns:1fr .9fr;gap:10%;align-items:center}.space-photo{height:640px;overflow:hidden}.space-photo img{filter:brightness(.85) saturate(.7)}.space-copy p{font-size:15px;line-height:1.9;color:var(--muted);max-width:440px;margin-top:30px}
+.menu{padding:140px 0;background:#171715}.menu-head{display:flex;justify-content:space-between;align-items:end;margin-bottom:48px}.menu-head p{max-width:300px;color:var(--muted);font-size:12px;line-height:1.8}.menu-list{border-top:1px solid var(--line)}.menu-row{display:grid;grid-template-columns:150px 1fr auto;gap:24px;align-items:center;padding:25px 0;border-bottom:1px solid var(--line)}.menu-row .type{font-size:9px;letter-spacing:1.7px;text-transform:uppercase;color:var(--accent)}.menu-row h3{font:500 23px var(--display);letter-spacing:-.04em;margin:0 0 6px}.menu-row p{font-size:11px;color:var(--muted);margin:0}.price{font:500 18px var(--display);color:#e2d9ce}.disclaimer{font-size:10px;color:#8f8980;margin-top:22px;letter-spacing:.3px}
+.end-image{height:590px;position:relative;overflow:hidden}.end-image img{filter:brightness(.55) saturate(.65);object-position:center 56%}.end-image:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(0,0,0,.6),transparent 75%)}.end-image strong{position:absolute;z-index:1;left:50%;bottom:55px;transform:translateX(-50%);font:800 clamp(60px,11vw,150px)/.9 var(--display);letter-spacing:-.09em;text-transform:uppercase;white-space:nowrap}
+.contact{padding:135px 0 155px;text-align:center}.contact h2{font-size:clamp(58px,9vw,116px);margin:22px auto 24px}.contact p{max-width:410px;margin:0 auto 34px;color:var(--muted);font-size:14px;line-height:1.8}.cta{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:0 27px;background:var(--fg);color:#171614;font-size:10px;font-weight:700;letter-spacing:1.7px;text-transform:uppercase;transition:background .25s,transform .25s}.cta:hover{background:#d6a084;transform:translateY(-2px)}
+footer{border-top:1px solid var(--line);padding:25px 0 30px;color:#89847c;font-size:9px;letter-spacing:1.3px;text-transform:uppercase}.footer-row{display:flex;justify-content:space-between;gap:20px}
+@keyframes slowfloat{from{transform:scale(1.015) translateY(0)}to{transform:scale(1.06) translateY(-8px)}}
+:focus-visible{outline:2px solid #e4a17e;outline-offset:4px}
+@media(max-width:760px){.wrap{width:calc(100% - 40px)}header{height:68px;padding:0 20px}.nav{display:none}.brand{font-size:15px}.header-note{font-size:8px;padding:10px}.hero{min-height:720px}.hero-inner{width:calc(100% - 32px);margin-top:50px}.hero h1{font-size:clamp(65px,16.7vw,124px);letter-spacing:-.1em;margin:34px 0 22px}.hero-sub{font-size:13px;max-width:275px}.hero-meta{left:20px;bottom:24px;font-size:8px}.hero-index{right:20px;bottom:24px;font-size:8px}.intro,.space,.menu{padding:90px 0}.intro-grid,.statement-grid,.space-grid{grid-template-columns:1fr;gap:24px}.intro-copy{padding-top:8px}.intro-copy p{font-size:14px}.gallery{padding-bottom:90px}.gallery-head,.menu-head{display:block}.gallery-head p,.menu-head p{margin-top:20px}.gallery-grid{grid-template-columns:1fr}.gallery-main{height:430px}.gallery-stack{grid-template-columns:1fr 1fr;grid-template-rows:1fr;gap:8px}.gallery-small{height:205px}.img-caption{left:12px;bottom:13px;font-size:16px}.img-caption small{font-size:8px}.statement{padding:92px 0}.statement p{font-size:14px;margin-top:24px}.space-grid{gap:35px}.space-photo{height:410px;grid-row:1}.space-copy p{font-size:14px}.menu-row{grid-template-columns:1fr auto;gap:8px 14px;padding:20px 0}.menu-row .type{grid-column:1/-1}.menu-row h3{font-size:18px}.menu-row p{font-size:10px;line-height:1.5}.price{font-size:16px}.end-image{height:390px}.end-image strong{bottom:38px;font-size:clamp(48px,12vw,86px)}.contact{padding:95px 20px 105px}.contact h2{font-size:66px}.footer-row{flex-direction:column;align-items:center;text-align:center}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header>
+  <a class="brand" href="#" aria-label="La Sobremesa, inicio">LA <span>SOBREMESA.</span></a>
+  <nav class="nav" aria-label="Navegación principal"><a href="#cocina">La cocina</a><a href="#espacio">El espacio</a><a href="#carta">Carta</a></nav>
+  <a class="header-note" href="#carta">Descubrir la carta</a>
+</header>
+<main>
+<section class="hero" aria-labelledby="hero-title">
+  <div class="hero-image"><img src="assets/hero-tapas.webp" alt="Mesa con tapas y platos para compartir" fetchpriority="high"></div>
+  <div class="hero-inner">
+    <div class="eyebrow">Granada · Cocina para compartir</div>
+    <h1 id="hero-title"><span>La</span><span class="second">Sobremesa.</span></h1>
+    <p class="hero-sub">Una mesa larga. Platos al centro. Y todo el tiempo del mundo.</p>
+  </div>
+  <span class="hero-meta">Una casa para quedarse</span><span class="hero-index">01 — 04</span>
+</section>
+<section class="intro" id="cocina">
+  <div class="wrap intro-grid">
+    <div><div class="micro">Nuestra manera</div><h2>Lo mejor<br>pasa alrededor<br>de la mesa.</h2></div>
+    <div class="intro-copy"><p>Hay comidas que se alargan, brindis que se repiten y platos que saben mejor cuando se comparten.</p><p>En <strong>La Sobremesa</strong> celebramos esa forma tan nuestra de juntarnos: cocina reconocible, producto apetecible y un ambiente donde nadie mira el reloj.</p></div>
+  </div>
+</section>
+<section class="gallery">
+  <div class="wrap">
+    <div class="gallery-head"><div><div class="micro">De nuestra cocina</div><h2>Al centro.<br>Sin más.</h2></div><p>Para abrir boca, para compartir o para pedir ese plato que siempre apetece.</p></div>
+    <div class="gallery-grid">
+      <a class="gallery-main" href="#carta"><img src="assets/main-dishes.webp" alt="Selección de platos de cocina para compartir" loading="lazy"><span class="img-caption"><small>La cocina</small>Sabores que reúnen</span></a>
+      <div class="gallery-stack">
+        <a class="gallery-small" href="#carta"><img src="assets/dessert.webp" alt="Postre de la casa" loading="lazy"><span class="img-caption"><small>Algo dulce</small>Deja sitio</span></a>
+        <a class="gallery-small" href="#carta"><img src="assets/tapas-spread.webp" alt="Selección de tapas variadas" loading="lazy"><span class="img-caption"><small>Para empezar</small>Una más</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="statement">
+  <div class="wrap statement-grid"><div><div class="micro">La sobremesa no se negocia</div><h2>Sin prisa.<br>Con mucho<br>sabor.</h2></div><p>Una mesa llena, algo rico en el centro y gente con ganas de ponerse al día. No hace falta mucho más.</p></div>
+</section>
+<section class="space" id="espacio">
+  <div class="wrap space-grid">
+    <div class="space-photo"><img src="assets/interior.webp" alt="Interior cálido de una taberna con mesas de madera" loading="lazy"></div>
+    <div class="space-copy"><div class="micro">El espacio</div><h2>Un sitio<br>para volver.</h2><p>Madera, luz cálida, una barra con vida y mesas donde siempre cabe alguien más. Un lugar para empezar con “solo una” y dejar que la noche siga.</p></div>
+  </div>
+</section>
+<section class="menu" id="carta">
+  <div class="wrap">
+    <div class="menu-head"><div><div class="micro">Cocina de aquí</div><h2>Nuestra carta.</h2></div><p>Platos al centro, recetas reconocibles y algo dulce para terminar. Una propuesta de carta creada para este proyecto conceptual.</p></div>
+    <div class="menu-list">
+      <div class="menu-row"><div class="type">Para empezar</div><div><h3>Pan de masa madre, AOVE y tomate</h3><p>Pan tostado, tomate rallado y aceite de oliva virgen extra.</p></div><div class="price">4,50 €</div></div>
+      <div class="menu-row"><div class="type">Para empezar</div><div><h3>Ensaladilla de la casa</h3><p>Patata, ventresca, piparras y regañás.</p></div><div class="price">9 €</div></div>
+      <div class="menu-row"><div class="type">Para compartir</div><div><h3>Croquetas cremosas</h3><p>Jamón ibérico · seis unidades.</p></div><div class="price">12 €</div></div>
+      <div class="menu-row"><div class="type">Para compartir</div><div><h3>Patatas bravas</h3><p>Patata dorada, salsa brava y alioli suave.</p></div><div class="price">8 €</div></div>
+      <div class="menu-row"><div class="type">De la cocina</div><div><h3>Albóndigas guisadas</h3><p>En salsa de tomate asado y patatas.</p></div><div class="price">14 €</div></div>
+      <div class="menu-row"><div class="type">De la brasa</div><div><h3>Entrecot de vaca</h3><p>A la brasa, patatas y pimientos de padrón.</p></div><div class="price">22 €</div></div>
+      <div class="menu-row"><div class="type">Algo dulce</div><div><h3>Tarta de queso</h3><p>Horneada, cremosa y con base crujiente.</p></div><div class="price">7 €</div></div>
+      <div class="menu-row"><div class="type">Algo dulce</div><div><h3>Torrija caramelizada</h3><p>Con crema ligera y helado de vainilla.</p></div><div class="price">8 €</div></div>
+    </div>
+    <p class="disclaimer">Carta y precios ficticios · Contenido de demostración.</p>
+  </div>
+</section>
+<section class="end-image" aria-label="Una mesa preparada para compartir"><img src="assets/sharing-table.webp" alt="" loading="lazy"><strong>Una más.</strong></section>
+<section class="contact"><div class="micro">La mesa está puesta</div><h2>Quédate<br>un rato más.</h2><p>La Sobremesa es un proyecto conceptual de diseño web para hostelería.</p><a class="cta" href="#carta">Explorar la carta</a></section>
+</main>
+<footer><div class="wrap footer-row"><span>© La Sobremesa · Proyecto conceptual</span><span>Diseño de experiencia digital</span></div></footer>
+</body></html>

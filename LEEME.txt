@@ -1,0 +1,6 @@
+LA SOBREMESA — REDISEÑO PREMIUM V1
+
+Proyecto conceptual. Carta y precios ficticios.
+Abrir index.html para previsualizar.
+Todas las imágenes están optimizadas en formato WebP dentro de assets/.
+No hay teléfono ni sistema de reservas real configurado.
